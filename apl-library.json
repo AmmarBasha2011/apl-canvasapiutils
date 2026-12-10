@@ -3,7 +3,7 @@
  "package": "canvasapiutils",
  "version": "1.0.0",
  "title": "مكتبة canvasapiutils للغة APL",
- "description": "مكتبة canvasapiutils للغة APL. كلمات عربية للغة APL تلف حزمة canvasapiutils.",
+ "description": "أدوات مساعدة لواجهة Canvas LMS بأسماء عربية: طباعة الكائنات وحساب الأيام الماضية.",
  "entry": "canvasapiutils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
