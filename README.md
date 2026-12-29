@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة canvasapiutils للغة APL
 
 مكتبة canvasapiutils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `canvasapiutils`.
